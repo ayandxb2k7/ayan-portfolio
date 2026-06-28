@@ -1,4 +1,4 @@
-# Ayan Khan — Recruiter Portfolio v2
+# Ayan Khan Portfolio
 
 Ultra premium static portfolio with:
 - Three.js animated background
